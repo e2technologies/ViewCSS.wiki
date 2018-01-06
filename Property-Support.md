@@ -55,6 +55,7 @@ number.  For example, a value of 0.75 for "opacity" would be ```"opacity" : "0.7
 ## Properties
 
 ### background-color
+---
 The "background-color" property will set the "backgroundColor" attribute
 of the UIView.
 
@@ -68,6 +69,7 @@ UIView
   - *color* - Sets the background color to the specified color
 
 ### color
+---
 The "color" property will set the color of text
 
 #### format:
@@ -80,6 +82,7 @@ UILabel, UITextView, UITextField, UIButton
   - *color* - Sets the text color to the specified color
 
 ### border-radius
+---
 The "border-radius" property will set the border of the view
 
 #### format:
@@ -92,6 +95,7 @@ UIView
   - *length* - Defines the shape of the corners
 
 ### border-width
+---
 The "border-width" property will set the width of the border.
 
 #### format:
@@ -101,13 +105,13 @@ The "border-width" property will set the width of the border.
 UIView
 
 #### values:
-
   - medium - Specifies a medium border of "2px"
   - thin - Specifies a thin border of "1px"
   - thick - Specifies a thick border of "3px"
   - *length* - Allows you to define the thickness of the border
 
 ### border-color
+---
 The "border-color" property will set the color of the border
 
 #### format:
@@ -120,6 +124,7 @@ UIView
   - *color* - Sets the border color to the specified color
 
 ### font-size
+---
 The "font-size" property will set the size of the font.  This assumes "system"
 font.  The library uses a font size of "15" as the default and then scales that 
 value based on the property value
@@ -142,6 +147,7 @@ UILabel, UITextView, UITextField, UIButton
   - *percentage* - Sets the font-size to a percent of the *default*
 
 ### font-size-scale (custom)
+---
 The "font-size-scale" property will scale the size of the font based on
 the setting
 
@@ -156,6 +162,7 @@ UILabel, UITextView, UITextField, UIButton
   - *number* - Font size scales based on the number that is passed in from 0.0 to 1.0
 
 ### font-weight
+---
 The "font-weight" property will set the weight of the font.  Note that this
 is only available in iOS 8.2 and above (it will just ignore the value if
 used on an earlier OS version)
@@ -182,6 +189,7 @@ UILabel, UITextView, UITextField, UIButton
   - 900 - This is "black" in iOS terms
 
 ### opacity
+---
 The "opacity" property will set the "alpha" attribute of the view
 
 #### format:
@@ -194,6 +202,7 @@ UIView
   - *number* - Specifies the opacity. From 0.0 (fully transparent) to 1.0 (fully opaque)
 
 ### text-align
+---
 The "text-align" property will set the alignment of the text
 
 #### format:
@@ -210,6 +219,7 @@ UILabel, UITextView, UITextField, UIButton
     newspapers and magazines)
 
 ### text-overflow
+---
 The "text-overflow" property will set overflow behavior of the text
 
 #### format:
@@ -223,6 +233,7 @@ UILabel, UIButton
   - ellipsis - Render an ellipsis ("...") to represent clipped text
 
 ### text-shadow
+---
 The "text-shadow" property will set the shadow for the text
 
 #### format:
@@ -246,6 +257,7 @@ color - Optional.  the color of the shadow
   - *color*
 
 ### text-shadow-opacity (custom)
+---
 The "text-shadow-opacity" property will set the "opacity" of the shadow.  This is
 used to override the default of "1.0"
 
@@ -259,6 +271,7 @@ UILabel, UITextView, UITextField, UIButton
   - *number* - Specifies the opacity. From 0.0 (fully transparent) to 1.0 (fully opaque)
 
 ### text-transform
+---
 The "text-transform" property allows the developer to define transform
 
 #### format:
@@ -273,6 +286,7 @@ UILabel, UITextView
   - capitalize - Transforms the first character of each word to uppercase
 
 ### text-decoration-color
+---
 The "text-transform-color" property allows the developer to define the color
 of the decoration
 
@@ -286,6 +300,7 @@ UILabel, UITextView
   - *color* - Specifies the color of the text-decoration
 
 ### text-decoration-line
+---
 The "text-decoration-line" property allows the developer to define the type 
 of line to decorate the text with
 
@@ -301,6 +316,7 @@ UILabel, UITextView
   - line-through - Defines a line through the text
 
 ### text-decoration-style
+---
 The "text-decoration-style" property allows the developer to define the type 
 of style to apply to the line
 
@@ -318,6 +334,7 @@ UILabel, UITextView
   - wavy - (UNSUPPORTED) The line will display as a wavy line
 
 ### tint-color (custom)
+---
 The "tint-color" property will set the tint of the view
 
 #### format:
