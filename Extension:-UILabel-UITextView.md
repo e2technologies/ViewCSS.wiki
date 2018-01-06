@@ -1,4 +1,4 @@
-## Property: .cssText
+## Property: cssText
 
 ```swift
 var cssText: String?
