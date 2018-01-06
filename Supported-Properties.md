@@ -68,7 +68,7 @@ would be ```"border-radius" : "20px"```
 The "number" property provides a way to specify a raw number.  It expects just the
 number.  For example, a value of 0.75 for "opacity" would be ```"opacity" : "0.75"```
 
-## Attributes
+## Properties
 ### background-color
 The "background-color" property will set the "backgroundColor" attribute
 of the UIView.
