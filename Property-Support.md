@@ -15,6 +15,7 @@ The ViewCSS library supports the below CSS properties for general configuration
 | font-weight         |        |    X    |      X      |     X      |     X    |           |
 | opacity             |    X   |    -    |      -      |     -      |     -    |     X     |
 | text-align          |        |    X    |      X      |     X      |     X    |     X     |
+| text-overflow       |        |    X    |             |            |     X    |     X     |
 | text-shadow         |        |    X    |      X      |     X      |     X    |     X     |
 | text-shadow-opacity |        |    X    |      X      |     X      |     X    |     X     |
 | tint-color          |    X   |    -    |      -      |     -      |     -    |     X     |
@@ -181,6 +182,15 @@ It supports the following values
   - center - Centers the text
   - justify - Stretches the lines so that each line has equal width (like in
     newspapers and magazines)
+
+### text-overflow
+The "text-overflow" property will set the "lineBreakMode" attribute of the text
+view (only UILabel and UIButton)
+
+It supports the following values
+
+  - clip - Clips the text
+  - ellipsis - Render an ellipsis ("...") to represent clipped text
 
 ### text-shadow
 The "text-shadow" property will set the "layer.shadow*" attributes of the text
