@@ -1,3 +1,9 @@
+## Property: .cssText
+
+```swift
+var cssText: String?
+```
+
 In order to support different text manipulations, ViewCSS wraps the
 "NSAttributedText" features to allow CSS to be applied to displayed text.
 An example is shown below
@@ -34,7 +40,7 @@ properties are supported by the ".cssText" method
   - text-decoration-line
   - text-decoration-style
 
-#### span
+### span
 
 The ".cssText" method supports the HTML "span" element to allow portions
 of the text to be modified independently.  An example of this is shown below
@@ -118,7 +124,7 @@ Note that the above example is intended to illustrate the order in which the
 library parses the attribute dictionary.  It is not recommended to make examples 
 that are this complicated.
 
-#### links
+### links
 
 Links are done by using the standard HTML "\<a href=url\>" tag.  An example of
 this is shown below
@@ -139,4 +145,4 @@ class MyCustomCell: UITableViewCell {
 }
 ```
 
-Note that this only works in UITextViews.
+Note that hyperlinks only work in UITextView (OS limitation).
