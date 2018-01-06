@@ -9,6 +9,8 @@ The ViewCSS library supports the below CSS properties
 | [color](#color)                                  |   X   |     X     |
 | [font-size](#font-size)                          |   X   |     X     |
 | [font-size-scale](#font-size-scale)              |   X   |     X     |
+| [font-size-scale-max](#font-size-scale-max)      |   X   |     X     |
+| [font-size-scale-min](#font-size-scale-min)      |   X   |     X     |
 | [font-weight](#font-weight)                      |   X   |     X     |
 | [opacity](#opacity)                              |   X   |           |
 | [text-align](#text-align)                        |   X   |           |
@@ -146,7 +148,7 @@ UILabel, UITextView, UITextField, UIButton
   - *length* - Sets the font-size to a fixed size in px
   - *percentage* - Sets the font-size to a percent of the *default*
 
-### font-size-scale (custom)
+### font-size-scale
 ---
 The "font-size-scale" property will scale the size of the font based on
 the setting
@@ -160,6 +162,36 @@ UILabel, UITextView, UITextField, UIButton
 #### values:
   - auto - Font size scales based on the user's OS settings
   - *number* - Font size scales based on the number that is passed in from 0.0 to 1.0
+
+### font-size-scale-max
+---
+The "font-size-scale-max" property will limit the scaling of the text to the max value
+
+#### format:
+"font-size-scale-max" : *percentage*|*length*|*number*
+
+#### classes:
+UILabel, UITextView, UITextField, UIButton
+
+#### values:
+  - *percentage* - Specify max as a percentage of the default (15px)
+  - *number* - Specify max as a scale of the default (15px)
+  - *length* - Specify max as a number of pixels
+
+### font-size-scale-min
+---
+The "font-size-scale-min" property will limit the scaling of the text to the min value
+
+#### format:
+"font-size-scale-min" : *percentage*|*length*|*number*
+
+#### classes:
+UILabel, UITextView, UITextField, UIButton
+
+#### values:
+  - *percentage* - Specify min as a percentage of the default (15px)
+  - *number* - Specify min as a scale of the default (15px)
+  - *length* - Specify min as a number of pixels
 
 ### font-weight
 ---
@@ -333,7 +365,7 @@ UILabel, UITextView
   - dashed - The line will display as a dashed line
   - wavy - (UNSUPPORTED) The line will display as a wavy line
 
-### tint-color (custom)
+### tint-color
 ---
 The "tint-color" property will set the tint of the view
 
