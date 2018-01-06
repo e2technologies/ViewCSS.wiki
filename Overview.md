@@ -42,7 +42,7 @@ class MyCustomViewController: UIViewController {
     }
     
     var setText(firstName: String, lastName: String) {
-        self.label1?.cssText = "\(firstName)<span class="bold">\(lastName)</span>"
+        self.label1?.cssText = "\(firstName)<span class=\"bold\">\(lastName)</span>"
     }
 }
 ```
@@ -58,7 +58,7 @@ compiled application.  For example, the CSS dictionary could be a json
 file that is stored on a server somewhere that the application can
 periodically check for updates.
 
-Also since only the properties that are in the dictionary are modified,
+Since only the properties that are in the dictionary are modified,
 you can use this library purely as a way to override the default settings.
 In other words, you do not need to have every property defined in the
 dictionary, just those where you want to override a specific setting.
