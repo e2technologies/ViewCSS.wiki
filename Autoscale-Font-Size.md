@@ -35,7 +35,7 @@ CSS variables as shown below.
 ```swift
 let css: [String:Any] = [
     ":root": [
-        "--global-font-size-scale": "1.0"
+        "--global-font-size-scale": "1.25"
     ],
     "my_controller.label": [
         "font-size-scale": "var(--global-font-size-scale)"
@@ -58,8 +58,19 @@ UIApplication.shared.preferredContentSizeCategory to get the user's setting
 and a "0.15" increment of the scaling factor for each "tick" that the user
 adjusts the size.
 
-Note that with auto, you are not in control of bounding the size.  You can 
-use the *number* approach described above if you need this.
+If you want to bound the size of the scaling, you can use the "font-size-scale-min"
+and "font-size-scale-max" properties.  These accept a *length* value.  An
+example is shown below
+
+```swift
+let css: [String:Any] = [
+    "my_controller.label": [
+        "font-size-scale": "auto",
+        "font-size-scale-min": "8px",
+        "font-size-scale-max": "20px",
+    ]
+]
+```
 
 ### Retrieving the Scale Setting
 The scale factor being used by ViewCSS can be read by accessing the ".cssScale"
