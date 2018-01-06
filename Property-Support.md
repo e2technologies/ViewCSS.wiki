@@ -1,25 +1,25 @@
 The ViewCSS library supports the below CSS properties
 
-| Property               | css() | .cssText= |
-|:-----------------------|:-----:|:---------:|
-| background-color       |   X   |     X     |
-| border-color           |   X   |           |
-| border-radius          |   X   |           |
-| border-width           |   X   |           |
-| color                  |   X   |     X     |
-| font-size              |   X   |     X     |
-| font-size-scale        |   X   |     X     |
-| font-weight            |   X   |     X     |
-| opacity                |   X   |           |
-| text-align             |   X   |           |
-| text-decoration-color  |       |     X     |
-| text-decoration-line   |       |     X     |
-| text-decoration-style  |       |     X     |
-| text-overflow          |   X   |           |
-| text-shadow            |   X   |     X     |
-| text-shadow-opacity    |   X   |           |
-| text-transform         |       |     X     |
-| tint-color             |   X   |           |
+| Property                   | css() | .cssText= |
+|:---------------------------|:-----:|:---------:|
+| [background-color]()       |   X   |     X     |
+| [border-color]()           |   X   |           |
+| [border-radius]()          |   X   |           |
+| [border-width]()           |   X   |           |
+| [color]()                  |   X   |     X     |
+| [font-size]()              |   X   |     X     |
+| [font-size-scale]()        |   X   |     X     |
+| [font-weight]()            |   X   |     X     |
+| [opacity]()                |   X   |           |
+| [text-align]()             |   X   |           |
+| [text-decoration-color]()  |       |     X     |
+| [text-decoration-line]()   |       |     X     |
+| [text-decoration-style]()  |       |     X     |
+| [text-overflow]()          |   X   |           |
+| [text-shadow]()            |   X   |     X     |
+| [text-shadow-opacity]()    |   X   |           |
+| [text-transform]()         |       |     X     |
+| [tint-color]()             |   X   |           |
 
 ## Standard Types
 
