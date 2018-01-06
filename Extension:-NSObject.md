@@ -1,4 +1,4 @@
-## Method: .css
+## Method: css
 
 ```swift
 func css(object: Any?, class klass: String?, custom: ((ViewCSSConfig) -> Void)?=nil)
