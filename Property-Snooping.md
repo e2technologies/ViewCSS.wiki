@@ -1,5 +1,6 @@
 Snooping is a mechanism that provides a way to print out the initial values
-that the application currently has in order to pre-intialize the dictionary.
+that the UI elements currently have in order to pre-intialize you property
+dictionary.
 
 To turn on snooping, set the "snoop" flag on the ViewCSSManager.
 
