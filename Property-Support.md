@@ -1,25 +1,25 @@
 The ViewCSS library supports the below CSS properties
 
-| Property                                           | css() | .cssText= |
-|:---------------------------------------------------|:-----:|:---------:|
-| [background-color](###background-color)            |   X   |     X     |
-| [border-color](###border-color)                    |   X   |           |
-| [border-radius](###border-radius)                  |   X   |           |
-| [border-width](###border-width)                    |   X   |           |
-| [color](###color)                                  |   X   |     X     |
-| [font-size](###font-size)                          |   X   |     X     |
-| [font-size-scale](###font-size-scale)              |   X   |     X     |
-| [font-weight](###font-weight)                      |   X   |     X     |
-| [opacity](###opacity)                              |   X   |           |
-| [text-align](###text-align)                        |   X   |           |
-| [text-decoration-color](###text-decoration-color)  |       |     X     |
-| [text-decoration-line](###ext-decoration-line)     |       |     X     |
-| [text-decoration-style](###text-decoration-style)  |       |     X     |
-| [text-overflow](###text-overflow)                  |   X   |           |
-| [text-shadow](###text-shadow)                      |   X   |     X     |
-| [text-shadow-opacity](###text-shadow-opacity)      |   X   |           |
-| [text-transform](###text-transform)                |       |     X     |
-| [tint-color](###tint-color)                        |   X   |           |
+| Property                                         | css() | .cssText= |
+|:-------------------------------------------------|:-----:|:---------:|
+| [background-color](#background-color)            |   X   |     X     |
+| [border-color](#border-color)                    |   X   |           |
+| [border-radius](#border-radius)                  |   X   |           |
+| [border-width](#border-width)                    |   X   |           |
+| [color](#color)                                  |   X   |     X     |
+| [font-size](#font-size)                          |   X   |     X     |
+| [font-size-scale](#font-size-scale)              |   X   |     X     |
+| [font-weight](#font-weight)                      |   X   |     X     |
+| [opacity](#opacity)                              |   X   |           |
+| [text-align](#text-align)                        |   X   |           |
+| [text-decoration-color](#text-decoration-color)  |       |     X     |
+| [text-decoration-line](#ext-decoration-line)     |       |     X     |
+| [text-decoration-style](#text-decoration-style)  |       |     X     |
+| [text-overflow](#text-overflow)                  |   X   |           |
+| [text-shadow](#text-shadow)                      |   X   |     X     |
+| [text-shadow-opacity](#text-shadow-opacity)      |   X   |           |
+| [text-transform](#text-transform)                |       |     X     |
+| [tint-color](#tint-color)                        |   X   |           |
 
 ## Standard Types
 
