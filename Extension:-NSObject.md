@@ -122,3 +122,12 @@ class MyCustomCell: UITableViewCell {
 
 Note that "class" and "style" must have the same value that was used in the ".css" 
 call for the library to make the match
+
+## Property: cssScale
+
+```swift
+get var cssScale: CGFloat 
+```
+
+This property return the scale factor that is currently being used.  This is derived
+based on the user's custom size settings.
