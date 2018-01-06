@@ -1,5 +1,5 @@
 Snooping is a mechanism that provides a way to print out the initial values
-that the UI elements currently have in order to pre-intialize you property
+that the UI elements currently have in order to pre-intialize your property
 dictionary.
 
 To turn on snooping, set the "snoop" flag on the ViewCSSManager.
@@ -51,9 +51,11 @@ Properties for unknown class my_controller.label:
 ```
 
 This is intended to alert you that you specified the use of a class but
-the library didn't find one and it gives the suggested values.  Note that
-the "ViewCSSManager WARN: No match found..." message prints even if "snoop"
-is off.
+the library didn't find one and it will also provide the current values
+so you can populate your property dictionary.
+
+Note that the "ViewCSSManager WARN: No match found..." message prints 
+even if "snoop" is off.
 
 The second thing snoop does is store all of the values and allows you to 
 print them all at once, for example, when the app is backgrounded. This 
