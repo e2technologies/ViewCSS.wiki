@@ -1,7 +1,7 @@
-iOS offers the user the ability to globally change their font size settings.
-It is up to the application developer to implement this which can be extremely
-cumbersome.  If you are using "ViewCSS", this is straight forward (this is the 
-reason I thought to create this library).
+iOS offers the user the ability to globally change their content size settings.
+However, it is up to the responsibility of the developer to implement this 
+which can be extremely cumbersome.  If you are using "ViewCSS", this is straight
+forward (this is the reason I thought to create this library).
 
 ViewCSS defines the "font-size-scale" property which allows the developer to
 automatically specify that a certain text element should scale.  Note that it
@@ -14,11 +14,23 @@ no strange aliasing.  The final font size will be in the "config.font.scaledSize
 property of the config object.  This is the property that the 
 "config.font.getFont()" method uses.
 
-There are 2 ways (possibly more) to do this
+There are 2 ways to specify the scale size
 
-## number
+## Specifying a number for the "font-size-scale" Property
 The *number* value for "font-size-scale" allows a number to be specified.
-Using the CSS variables, the developer can do the following
+This is shown below
+
+```swift
+let css: [String:Any] = [
+    "my_controller.label": [
+        "font-size-scale": "1.25"
+    ]
+]
+```
+
+Note that this only changes the scaling for the specific element.  If you
+would like to globally control the scaling of all elements, you can user 
+CSS variables as shown below.
 
 ```swift
 let css: [String:Any] = [
@@ -38,7 +50,7 @@ force a cache flush by setting the CSS dictionary again.  Note that this
 could affect user experience because the views will not automatically reload
 so the user may see items of different sizes.
 
-## auto
+## Specifying "auto" for the "font-size-scale" Property
 By setting the "font-size-scale" property to "auto", you are telling the
 ViewCSS logic to decide automatically how much the font size should scale 
 based on the user's OS settings.  The library will use the 
@@ -48,3 +60,21 @@ adjusts the size.
 
 Note that with auto, you are not in control of bounding the size.  You can 
 use the *number* approach described above if you need this.
+
+### Retrieving the Scale Setting
+The scale factor being used by ViewCSS can be read by accessing the ".cssScale"
+property of any class or instance (it is attached to NSObject).  For example
+
+```swift
+class MyViewController : UITableViewCell {
+    override func awakeFromNib() {
+        super.awakeFromNib()
+
+        // Get the scale factor to change the size of a UI element
+        let scale = self.cssScale
+    }
+}
+```
+
+This will allow the developer to resize other UI elements based on the scale
+setting
