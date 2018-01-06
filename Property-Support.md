@@ -1,29 +1,29 @@
 The ViewCSS library supports the below CSS properties
 
-| Property                   | css() | .cssText= |
-|:---------------------------|:-----:|:---------:|
-| [background-color]()       |   X   |     X     |
-| [border-color]()           |   X   |           |
-| [border-radius]()          |   X   |           |
-| [border-width]()           |   X   |           |
-| [color]()                  |   X   |     X     |
-| [font-size]()              |   X   |     X     |
-| [font-size-scale]()        |   X   |     X     |
-| [font-weight]()            |   X   |     X     |
-| [opacity]()                |   X   |           |
-| [text-align]()             |   X   |           |
-| [text-decoration-color]()  |       |     X     |
-| [text-decoration-line]()   |       |     X     |
-| [text-decoration-style]()  |       |     X     |
-| [text-overflow]()          |   X   |           |
-| [text-shadow]()            |   X   |     X     |
-| [text-shadow-opacity]()    |   X   |           |
-| [text-transform]()         |       |     X     |
-| [tint-color]()             |   X   |           |
+| Property                                           | css() | .cssText= |
+|:---------------------------------------------------|:-----:|:---------:|
+| [background-color](###background-color)            |   X   |     X     |
+| [border-color](###border-color)                    |   X   |           |
+| [border-radius](###border-radius)                  |   X   |           |
+| [border-width](###border-width)                    |   X   |           |
+| [color](###color)                                  |   X   |     X     |
+| [font-size](###font-size)                          |   X   |     X     |
+| [font-size-scale](###font-size-scale)              |   X   |     X     |
+| [font-weight](###font-weight)                      |   X   |     X     |
+| [opacity](###opacity)                              |   X   |           |
+| [text-align](###text-align)                        |   X   |           |
+| [text-decoration-color](###text-decoration-color)  |       |     X     |
+| [text-decoration-line](###ext-decoration-line)     |       |     X     |
+| [text-decoration-style](###text-decoration-style)  |       |     X     |
+| [text-overflow](###text-overflow)                  |   X   |           |
+| [text-shadow](###text-shadow)                      |   X   |     X     |
+| [text-shadow-opacity](###text-shadow-opacity)      |   X   |           |
+| [text-transform](###text-transform)                |       |     X     |
+| [tint-color](###tint-color)                        |   X   |           |
 
 ## Standard Types
 
-### color
+### type: color
 The "color" property provides a few different ways to specify a color.
 
 It supports the following values
@@ -38,17 +38,17 @@ It supports the following values
     255 (FF).  An example of this for the color red is ```#FF0000```
   - ```transparent``` - A transparent color
 
-### percentage
+### type: percentage
 The "percentage" property provides a way to specify a percentage.  It expects the
 value to end with a "%".  For example, a value of 150 percent for "font-size" would
 be ```"font-size" : "150%"```
 
-### length
+### type: length
 The "length" property provides a way to specify a value in pixels.  It expects the
 value to end with a "px".  For example, a value of 20 pixels for "border-radius"
 would be ```"border-radius" : "20px"```
 
-### number
+### type: number
 The "number" property provides a way to specify a raw number.  It expects just the
 number.  For example, a value of 0.75 for "opacity" would be ```"opacity" : "0.75"```
 
