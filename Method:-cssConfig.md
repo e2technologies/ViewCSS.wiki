@@ -15,8 +15,8 @@ class MyCustomCell: UITableViewCell {
     }
     
     class var cellHeight: CGFloat {
-        let config = self.css(class: "label") // Note that "self" is "MyCustomCell"
-        if let font = config.font.getFont() {
+        let config = self.cssConfig(class: "label") // Note that "self" is "MyCustomCell"
+        if let font = config.font?.getFont() {
             // Estimate the height of the cell based on the font size
         }
     }
