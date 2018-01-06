@@ -1,4 +1,7 @@
-## func css(object: Any?, class klass: String?, custom: ((ViewCSSConfig) -> Void)?=nil)
+```swift
+func css(object: Any?, class klass: String?, custom: ((ViewCSSConfig) -> Void)?=nil)
+```
+
 The library extends "NSObject" to provide "css" helper methods that can
 be called.  The methods provide the developer a means to apply CSS to an 
 object.
@@ -86,31 +89,3 @@ class MyButton: UIButton {
 This will search for the following dictionaries
 
   - my_button
-
-## [class] func cssConfig(class klass: String?, style: String?) -> ViewCSSConfig
-The "cssConfig" method provides a way for the developer to access the config
-object directly from either the class or the instance that is calling "css".
-This is useful, for example, to get the font size in order to estimate how
-big a table view cell will be when subclassing UITableViewCell.  This is shown below
-
-```swift
-class MyCustomCell: UITableViewCell {
-    @IBOutlet weak var label: UILabel?
-    
-    override func awakFromNib() {
-        super.awakeFromNib()
-        
-        self.css(object: self.label, class: "label")
-    }
-    
-    class var cellHeight: CGFloat {
-        let config = self.css(class: "label") // Note that "self" is "MyCustomCell"
-        if let font = config.font.getFont() {
-            // Estimate the height of the cell based on the font size
-        }
-    }
-}
-```
-
-Note that the same value must be used for "class" and "style" for the library 
-to get the correct config.
