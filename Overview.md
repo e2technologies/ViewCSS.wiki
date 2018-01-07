@@ -1,8 +1,8 @@
 ViewCSS is a CSS like plugin for iOS Applications.  It provides a simple 
 interface to define different attributes for UIView elements.  It is intended
-to allow application developers/designers a simple interface to enable CSS
-reuse methodologies as well as overriding the values at run-time.  **It is NOT
-intended to replace auto layout, attributed text, NIBs, etc.**
+to allow application developers/designers to enable CSS reuse methodologies 
+as well as overriding the values at run-time.  **It is NOT intended to replace 
+auto layout, NIBs, etc.**
 
 An example of use is shown below
 
@@ -38,7 +38,7 @@ class MyCustomViewController: UIViewController {
         // ...
         
         self.css(object: self.label1, class: "label1")
-        self.css(object: self.label2, class: "bold label2")
+        self.css(object: self.label2, class: "label2")
     }
     
     var setText(firstName: String, lastName: String) {
