@@ -1,6 +1,6 @@
-Snooping is a mechanism that provides a way to print out the initial values
-that the UI elements currently have in order to pre-intialize your property
-dictionary.
+ViewCSS provides a mechanism referred to as "snooping" that will print the
+values of the different UI elements to the console.  This will give the
+developer a way to quickly initialize the property dictionary.
 
 To turn on snooping, set the "snoop" flag on the ViewCSSManager.
 
@@ -37,11 +37,11 @@ class MyController: UIViewController {
 }
 ```
 
-will print the following in the console
+will print the following to the console
 
 ```
-ViewCSSManager WARN: No match found for CSS class 'label' referenced from the object of type 'my_controller'
-Properties for unknown class my_controller.label:
+ViewCSSManager WARN: No match found for CSS class 'label1' referenced from the object of type 'my_controller'
+Properties for unknown class my_controller.label1:
 - {
   "font-size" : "15px",
   "text-align" : "left",
@@ -51,8 +51,8 @@ Properties for unknown class my_controller.label:
 ```
 
 This is intended to alert you that you specified the use of a class but
-the library didn't find one and it will also provide the current values
-so you can populate your property dictionary.
+the library didn't find a match.  It will also provide the current values
+of the UI element so you can populate your property dictionary.
 
 Note that the "ViewCSSManager WARN: No match found..." message prints 
 even if "snoop" is off.
@@ -81,4 +81,4 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 }
 ```
 
-This will print the entire dictionary in json to the console.
+This will print the entire dictionary in clean JSON to the console.
