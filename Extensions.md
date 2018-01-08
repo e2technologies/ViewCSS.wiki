@@ -1,6 +1,6 @@
 ViewCSS exposes the following methods and properties to the developer
 
-## NSObject Extension
+## NSObject
 
 ### Method: css
 ---
