@@ -15,13 +15,43 @@ The ViewCSS library supports the below CSS properties
 | [opacity](#opacity)                              |   X   |           |
 | [text-align](#text-align)                        |   X   |           |
 | [text-decoration-color](#text-decoration-color)  |       |     X     |
-| [text-decoration-line](#ext-decoration-line)     |       |     X     |
+| [text-decoration-line](#text-decoration-line)    |       |     X     |
 | [text-decoration-style](#text-decoration-style)  |       |     X     |
 | [text-overflow](#text-overflow)                  |   X   |           |
 | [text-shadow](#text-shadow)                      |   X   |     X     |
 | [text-shadow-opacity](#text-shadow-opacity)      |   X   |           |
 | [text-transform](#text-transform)                |       |     X     |
 | [tint-color](#tint-color)                        |   X   |           |
+
+## Config Object
+The resulting CSS dictionary is parsed into the "config" instance.  It has the
+following format
+
+ - var font: ViewCSSFontConfig?
+    - var size: CGFloat?
+    - var sizeScale: CGFloat?
+    - var sizeScaleMin: CGFloat?
+    - var sizeScaleMax: CGFloat?
+    - var weight: UIFont.Weight?
+    - var scaledSize: CGFloat?
+    - func getFont() -> UIFont?
+ - var border: ViewCSSBorderConfig?
+    - var radius: CGFloat?
+    - var width: CGFloat?
+    - var color: UIColor?
+ - var text: ViewCSSTextConfig?
+    - var align: NSTextAlignment?
+    - var overflow: NSLineBreakMode?
+    - var shadow: ViewCSSShadowConfig?
+    - var transform: Transform?
+    - var decorationLine: DecorationLine?
+    - var decorationColor: UIColor?
+    - var decorationStyle: NSUnderlineStyle?
+ - var background: ViewCSSBackgroundConfig?
+    - var color: UIColor?
+ - var tintColor: UIColor?
+ - var color: UIColor?
+ - var opacity: CGFloat?
 
 ## Standard Types
 
