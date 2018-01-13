@@ -9,7 +9,11 @@ Used to specify the class(es) and styling for the object
 #### prototype:
 
 ```swift
-func css(object: Any?, class klass: String?, style: String?, custom: ((ViewCSSConfig) -> Void)?=nil)
+func css(
+    object: Any?,
+    class: String?,
+    style: String?,
+    custom: ((ViewCSSConfig) -> Void)?=nil)
 ```
 
 #### parameters:
@@ -73,8 +77,13 @@ Used to fetch the config object for a corresponding "class" and "style"
 #### prototype:
 
 ```swift
-func cssConfig(class: String?, style: String?) -> ViewCSSConfig
-class func cssConfig(class: String?, style: String?) -> ViewCSSConfig
+func cssConfig(
+    class: String?,
+    style: String?) -> ViewCSSConfig
+
+class func cssConfig(
+    class: String?,
+    style: String?) -> ViewCSSConfig
 ```
 
 #### parameters:
@@ -125,7 +134,10 @@ Used to fetch the generated attributed string for some text
 #### prototype:
 
 ```swift
-static func generateCSSText(parentClass: String?, parentStyle: String?, text: String?) -> NSAttributedString?
+static func generateCSSText(
+    parentClass: String?,
+    parentStyle: String?,
+    text: String?) -> NSAttributedString?
 ```
 
 #### parameters:
