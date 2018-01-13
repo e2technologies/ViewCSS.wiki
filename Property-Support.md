@@ -88,8 +88,7 @@ number.  For example, a value of 0.75 for "opacity" would be ```"opacity" : "0.7
 
 ### background-color
 ---
-The "background-color" property will set the "backgroundColor" attribute
-of the UIView.
+The "background-color" property will set the background color of the view.
 
 #### format:
 "background-color" : *color*
