@@ -16,3 +16,4 @@ Welcome to the ViewCSS wiki!
  - [Customizing Callbacks](https://github.com/ericchapman/ViewCSS/wiki/HowTo:-Customizing-Callbacks)
  - [Customizing cssText String](https://github.com/ericchapman/ViewCSS/wiki/HowTo:-Customizing-.cssText-String)
  - [Autoscaling Font Size](https://github.com/ericchapman/ViewCSS/wiki/HowTo:-Autoscale-Font-Size)
+ - [Integration with Other Libraries](https://github.com/ericchapman/ViewCSS/wiki/HowTo:-Integration-with-Other-Libraries)
