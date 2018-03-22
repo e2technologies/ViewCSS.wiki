@@ -1,4 +1,4 @@
-The "cssText" property that is extended on the UILabel and UITextView elements
+The "cssText" property that is extended on the UILabel, UITextView and UIButton elements
 provides a wrapper around NSAttributedText to allow CSS to be applied to the
 text.  The [Property Support](https://github.com/ericchapman/ViewCSS/wiki/Property-Support)
 page defines the different properties that can be used to manipulate the text.
