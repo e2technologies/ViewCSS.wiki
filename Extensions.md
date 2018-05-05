@@ -23,7 +23,7 @@ func css(
  - class: String? - A list of classes for the object. This is similar to the "class" tag 
    used in standard HTML/CSS.  It expects the format ```"<class1> <class2> .."```
  - style: String? - A string of additional elements. This is similar to the "style" tag 
-   used in standard HTML/CSS.  It expects the format ```"<attribute1>:<value1>;<attribute2:<value2>; ..."
+   used in standard HTML/CSS.  It expects the format ```"<attribute1>:<value1>;<attribute2:<value2>; ..."```
  - custom: (ViewCSSConfig) -> Void - Optional callback that returns the generated config object
 
 #### notes:
@@ -91,7 +91,7 @@ class func cssConfig(
  - class: String? - A list of classes for the object. This is similar to the "class" tag 
    used in standard HTML/CSS.  It expects the format ```"<class1> <class2> .."```
  - style: String? - A string of additional elements. This is similar to the "style" tag 
-   used in standard HTML/CSS.  It expects the format ```"<attribute1>:<value1>;<attribute2:<value2>; ..."
+   used in standard HTML/CSS.  It expects the format ```"<attribute1>:<value1>;<attribute2:<value2>; ..."```
 
 #### notes:
 
