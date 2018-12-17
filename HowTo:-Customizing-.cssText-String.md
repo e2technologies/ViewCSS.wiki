@@ -67,3 +67,84 @@ Some notes about using links in .cssText
    method "textView( shouldinteractWithURL: in: interaction:)".  See the 
    [UITextViewDelegate](https://developer.apple.com/documentation/uikit/uitextviewdelegate)
    documentation for more details
+
+## Resizing UI Elements
+
+### From a UITableViewCell "class" method
+
+Often the user wants to resize the height of a **UITableViewCell** based on a some of the
+values in the cell.  We'll take the following example
+
+``` swift
+class CustomTableViewCell: UITableViewCell {
+    
+    @IBOutlet weak var captionLabel: UILabel?
+    
+    override func awakeFromNib() {
+        super.awakeFromNib()
+ 
+        self.css(object: self.captionLabel, class: "cell-title")
+    }
+    
+    func setCaption(_ caption: String?) {
+        self.captionLabel?.cssText = caption
+    }
+    
+    class func cellHeight(caption: String?) -> CGFloat {
+        let attributedText = (caption ?? "").cssText(parentClass: self, class: "cell-title")
+        
+        // TODO: Calculate the height using the attributedText "boundingRect" method
+        return 0
+    }
+}
+```
+
+Note that *cssText* should be called using the same parameters as the *css* call with the
+*parentClass* being the class of the object that invoked the *css* call.  More specifically
+
+``` swift
+<caller>.css(object: <object>, class: <class>, style: <style>)
+```
+
+becomes
+
+``` swift
+<string>.cssText(parentClass: <class of caller>, class: <class>, style: <style>)
+```
+
+### From a UIView "instance" method
+
+The user might also want to resize the height of a view based on the value.  See
+the following example
+
+``` swift
+class MyView: UIView {
+    
+    @IBOutlet weak var textTitle: UILabel?
+    @IBOutlet weak var viewHeight: NSLayoutConstraint?
+    
+    override func awakeFromNib() {
+        super.awakeFromNib()
+        
+        self.textTitle?.numberOfLines = 10
+        
+        self.css()
+        self.css(object: self.textTitle, class: "cell-title")
+    }
+    
+    func setText(_ text: String?) {
+        // Set the text
+        self.textTitle?.cssText = text
+        
+        // Recalculate the height
+        var height: CGFloat = 0
+        if let attributedText = self.textTitle?.cssAttributedText {
+            // TODO: Calculate the height using the attributedText "boundingRect" method
+        }
+        self.viewHeight?.constant = height+20
+    }
+}
+```
+
+Note that in this example, the "cssAttributedText"" property is used to retrieve the
+**NSAttributedString** after it has been generated.  This saves processing time.
