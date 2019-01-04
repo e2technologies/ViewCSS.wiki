@@ -10,9 +10,9 @@ Used to specify the class(es) and styling for the object
 
 ```swift
 func css(
-    object: Any?,
-    class: String?,
-    style: String?,
+    object: Any?=nil,
+    class: String?=nil,
+    style: String?=nil,
     custom: ((ViewCSSConfig) -> Void)?=nil)
 ```
 
@@ -57,19 +57,6 @@ class MyTableViewCell: UITableViewCell {
     }
 }
 ```
-
-#### variations:
-
-```swift
-func css(custom: ((ViewCSSConfig) -> Void)?=nil)    
-func css(style: String?, custom: ((ViewCSSConfig) -> Void)?=nil)
-func css(class: String?, custom: ((ViewCSSConfig) -> Void)?=nil)  
-func css(class: String?, style: String?, custom: ((ViewCSSConfig) -> Void)?=nil)   
-func css(object: Any?, custom: ((ViewCSSConfig) -> Void)?=nil)
-func css(object: Any?, style: String?, custom: ((ViewCSSConfig) -> Void)?=nil)   
-func css(object: Any?, class: String?, custom: ((ViewCSSConfig) -> Void)?=nil)
-```
-
 ### Method: cssConfig
 ---
 Used to fetch the config object for a corresponding "class" and "style"
@@ -78,12 +65,12 @@ Used to fetch the config object for a corresponding "class" and "style"
 
 ```swift
 func cssConfig(
-    class: String?,
-    style: String?) -> ViewCSSConfig
+    class: String?=nil,
+    style: String?=nil) -> ViewCSSConfig
 
 class func cssConfig(
-    class: String?,
-    style: String?) -> ViewCSSConfig
+    class: String?=nil,
+    style: String?=nil) -> ViewCSSConfig
 ```
 
 #### parameters:
@@ -116,15 +103,6 @@ class MyTableViewCell: UITableViewCell {
         // Do something
     }
 }
-```
-
-#### variations:
-
-```swift
-func cssConfig(style: String?) -> ViewCSSConfig
-func cssConfig(class: String?) -> ViewCSSConfig
-class func cssConfig(style: String?) -> ViewCSSConfig
-class func cssConfig(class: String?) -> ViewCSSConfig
 ```
 
 ### Method: static generateCSSText
